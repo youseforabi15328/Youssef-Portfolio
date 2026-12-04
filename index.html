@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Youssef Ahmed Orabi — Front-End & Back-End Web Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Background Ambient Layers -->
+  <canvas id="neural-canvas" aria-hidden="true"></canvas>
+  <div class="ambient-glow glow-cyan" aria-hidden="true"></div>
+  <div class="ambient-glow glow-violet" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <span class="brand-mark">&lt;YO /&gt;</span>
+        <span class="brand-name">Youssef Orabi</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a href="#contact" class="btn btn-sm btn-primary">Let's Talk</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="status-pill">
+            <span class="status-dot"></span>
+            <span>Available for Web Projects &amp; Collaborations</span>
+          </div>
+
+          <h1 class="hero-title">
+            Hi, I'm <span class="gradient-text">Youssef Ahmed Orabi</span>
+          </h1>
+
+          <div class="role-line">
+            <span class="role-prefix">~/role $</span>
+            <span id="typed-role" class="typed-text"></span>
+            <span class="cursor">|</span>
+          </div>
+
+          <p class="hero-bio">
+            18-year-old First-Year Computer Science student at <strong>Innovation University (10th of Ramadan City)</strong>.
+            Passionate about building fast, reliable, and modern web applications across both Front-End and Back-End.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">
+              <span>Explore PC Doctor X</span>
+              <span aria-hidden="true">→</span>
+            </a>
+            <a href="https://github.com/youseforabi15328" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">
+              GitHub
+            </a>
+            <a href="https://www.linkedin.com/in/yousef-orabi-086868438/" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">
+              LinkedIn
+            </a>
+          </div>
+
+          <div class="hero-stats">
+            <div class="stat-item">
+              <span class="stat-value">18</span>
+              <span class="stat-label">Years Old</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <span class="stat-value">Year 1</span>
+              <span class="stat-label">CS @ Innovation Univ.</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <span class="stat-value">Full-Stack</span>
+              <span class="stat-label">Front-End &amp; Back-End</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Portrait Card -->
+        <div class="hero-visual reveal">
+          <div class="portrait-ring">
+            <div class="portrait-card tilt-card">
+              <img src="profile.jpg" alt="Youssef Ahmed Orabi" class="portrait-img" />
+              <div class="portrait-overlay">
+                <span class="portrait-tag">Youssef Ahmed Orabi</span>
+                <span class="portrait-sub">Front-End &amp; Back-End Developer</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">01 // ABOUT ME</span>
+          <h2>Building Practical Web Solutions</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="glass-card about-main reveal tilt-card">
+            <h3>Who I Am</h3>
+            <p>
+              I'm <strong>Youssef Ahmed Orabi</strong>, an 18-year-old developer and first-year student in the
+              <strong>Faculty of Computers and Information at Innovation University in 10th of Ramadan City</strong>.
+              I focus heavily on web creation—turning ideas into responsive interfaces and functional back-end logic.
+            </p>
+            <p>
+              While I'm currently building my foundation with one flagship shipped project, <strong>PC Doctor X</strong>,
+              every build I make is focused on clarity, performance, and real-world usability.
+            </p>
+          </div>
+
+          <div class="about-side">
+            <div class="glass-card info-card reveal tilt-card">
+              <span class="info-label">Education</span>
+              <h4>Faculty of Computers &amp; Information</h4>
+              <p>Innovation University — 10th of Ramadan City (Freshman / Year 1)</p>
+            </div>
+            <div class="glass-card info-card reveal tilt-card">
+              <span class="info-label">Core Focus</span>
+              <h4>Web Development (Front-End &amp; Back-End)</h4>
+              <p>Interactive UI, clean architecture, APIs &amp; edge/server workflows</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">02 // CAPABILITIES</span>
+          <h2>Front-End &amp; Back-End Stack</h2>
+        </div>
+
+        <div class="skills-grid">
+          <div class="glass-card skill-card reveal tilt-card">
+            <div class="skill-icon">FE</div>
+            <h3>Front-End Development</h3>
+            <p>Crafting clean, responsive, and animated web interfaces that adapt smoothly across screens.</p>
+            <div class="chips">
+              <span>HTML5</span>
+              <span>CSS3</span>
+              <span>JavaScript</span>
+              <span>Responsive UI</span>
+              <span>Animations</span>
+            </div>
+          </div>
+
+          <div class="glass-card skill-card reveal tilt-card">
+            <div class="skill-icon">BE</div>
+            <h3>Back-End &amp; Deployment</h3>
+            <p>Structuring server logic, request handling, and fast cloud/edge deployments.</p>
+            <div class="chips">
+              <span>Server Logic</span>
+              <span>REST / APIs</span>
+              <span>Cloudflare Workers</span>
+              <span>Git &amp; GitHub</span>
+            </div>
+          </div>
+
+          <div class="glass-card skill-card reveal tilt-card">
+            <div class="skill-icon">CS</div>
+            <h3>Computer Science Foundations</h3>
+            <p>Strengthening core programming logic, problem solving, and structured software habits.</p>
+            <div class="chips">
+              <span>Problem Solving</span>
+              <span>Algorithms &amp; Logic</span>
+              <span>Clean Code</span>
+              <span>Debugging</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Project Section -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">03 // FEATURED PROJECT</span>
+          <h2>PC Doctor X</h2>
+        </div>
+
+        <div class="project-showcase glass-card reveal tilt-card">
+          <div class="project-browser">
+            <div class="browser-bar">
+              <span class="dot red"></span>
+              <span class="dot yellow"></span>
+              <span class="dot green"></span>
+              <span class="browser-url">pc-doctor-x.hly327631.workers.dev</span>
+            </div>
+            <div class="browser-body">
+              <div class="terminal-preview">
+                <div class="term-line"><span class="term-cmd">$</span> initializing <strong>PC Doctor X</strong>...</div>
+                <div class="term-line"><span class="term-ok">[OK]</span> Front-end interface loaded</div>
+                <div class="term-line"><span class="term-ok">[OK]</span> Back-end worker endpoint active</div>
+                <div class="term-line"><span class="term-info">[STATUS]</span> Live &amp; deployed on Cloudflare Workers</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-details">
+            <div class="badge-row">
+              <span class="badge">Flagship Project #1</span>
+              <span class="badge badge-accent">Live Deployment</span>
+            </div>
+            <h3>PC Doctor X</h3>
+            <p>
+              My first complete web project built and deployed live. Designed to deliver a clear,
+              accessible web experience backed by server/worker functionality and full source code available on GitHub.
+            </p>
+            <div class="chips">
+              <span>Front-End</span>
+              <span>Back-End</span>
+              <span>Cloudflare Workers</span>
+              <span>Web App</span>
+            </div>
+            <div class="project-links">
+              <a href="https://pc-doctor-x.hly327631.workers.dev/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                <span>Live Website</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+              <a href="https://github.com/youseforabi15328/PC-Doctor-X#pc-doctor-x" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">
+                <span>GitHub Repository</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">04 // CONNECT</span>
+          <h2>Get In Touch</h2>
+        </div>
+
+        <div class="contact-grid">
+          <a href="https://wa.me/201151632914" target="_blank" rel="noopener noreferrer" class="glass-card contact-card reveal tilt-card">
+            <span class="contact-type">WhatsApp</span>
+            <strong>+20 115 163 2914</strong>
+            <span class="contact-action">Message directly on WhatsApp →</span>
+          </a>
+
+          <a href="https://github.com/youseforabi15328" target="_blank" rel="noopener noreferrer" class="glass-card contact-card reveal tilt-card">
+            <span class="contact-type">GitHub</span>
+            <strong>@youseforabi15328</strong>
+            <span class="contact-action">View repositories &amp; code →</span>
+          </a>
+
+          <a href="https://www.linkedin.com/in/yousef-orabi-086868438/" target="_blank" rel="noopener noreferrer" class="glass-card contact-card reveal tilt-card">
+            <span class="contact-type">LinkedIn</span>
+            <strong>Youssef Orabi</strong>
+            <span class="contact-action">Connect on LinkedIn →</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Youssef Ahmed Orabi. Built with care.</p>
+      <p class="footer-sub">Innovation University — Faculty of Computers &amp; Information</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
